@@ -346,3 +346,10 @@ LearnVault, please reach out through our official channels.
 
 _LearnVault — Built for African learners. Powered by community. Governed by
 effort._
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-23
